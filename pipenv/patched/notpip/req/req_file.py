@@ -11,15 +11,15 @@ import sys
 import optparse
 import warnings
 
-from pip._vendor.six.moves.urllib import parse as urllib_parse
-from pip._vendor.six.moves import filterfalse
+from pip9._vendor.six.moves.urllib import parse as urllib_parse
+from pip9._vendor.six.moves import filterfalse
 
-import pip
-from pip.download import get_file_content
-from pip.req.req_install import InstallRequirement
-from pip.exceptions import (RequirementsFileParseError)
-from pip.utils.deprecation import RemovedInPip10Warning
-from pip import cmdoptions
+import pip9
+from pip9.download import get_file_content
+from pip9.req.req_install import InstallRequirement
+from pip9.exceptions import (RequirementsFileParseError)
+from pip9.utils.deprecation import RemovedInPip10Warning
+from pip9 import cmdoptions
 
 __all__ = ['parse_requirements']
 
@@ -66,13 +66,13 @@ def parse_requirements(filename, finder=None, comes_from=None, options=None,
     """Parse a requirements file and yield InstallRequirement instances.
 
     :param filename:    Path or url of requirements file.
-    :param finder:      Instance of pip.index.PackageFinder.
+    :param finder:      Instance of pip9.index.PackageFinder.
     :param comes_from:  Origin description of requirements.
     :param options:     cli options.
-    :param session:     Instance of pip.download.PipSession.
+    :param session:     Instance of pip9.download.PipSession.
     :param constraint:  If true, parsing a constraint file rather than
         requirements file.
-    :param wheel_cache: Instance of pip.wheel.WheelCache
+    :param wheel_cache: Instance of pip9.wheel.WheelCache
     """
     if session is None:
         raise TypeError(
@@ -226,7 +226,7 @@ def process_line(line, filename, line_number, finder=None, comes_from=None,
             finder.index_urls = [opts.index_url]
         if opts.use_wheel is False:
             finder.use_wheel = False
-            pip.index.fmt_ctl_no_use_wheel(finder.format_control)
+            pip9.index.fmt_ctl_no_use_wheel(finder.format_control)
         if opts.no_index is True:
             finder.index_urls = []
         if opts.extra_index_urls:

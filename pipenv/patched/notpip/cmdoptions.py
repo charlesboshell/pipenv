@@ -13,12 +13,12 @@ from functools import partial
 from optparse import OptionGroup, SUPPRESS_HELP, Option
 import warnings
 
-from pip.index import (
+from pip9.index import (
     FormatControl, fmt_ctl_handle_mutual_exclude, fmt_ctl_no_binary,
     fmt_ctl_no_use_wheel)
-from pip.models import PyPI
-from pip.locations import USER_CACHE_DIR, src_prefix
-from pip.utils.hashes import STRONG_HASHES
+from pip9.models import PyPI
+from pip9.locations import USER_CACHE_DIR, src_prefix
+from pip9.utils.hashes import STRONG_HASHES
 
 
 def make_option_group(group, parser):

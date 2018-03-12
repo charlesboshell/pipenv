@@ -4,14 +4,14 @@ import logging
 import tempfile
 import os.path
 
-from pip.compat import samefile
-from pip.exceptions import BadCommand
-from pip._vendor.six.moves.urllib import parse as urllib_parse
-from pip._vendor.six.moves.urllib import request as urllib_request
-from pip._vendor.packaging.version import parse as parse_version
+from pip9.compat import samefile
+from pip9.exceptions import BadCommand
+from pip9._vendor.six.moves.urllib import parse as urllib_parse
+from pip9._vendor.six.moves.urllib import request as urllib_request
+from pip9._vendor.packaging.version import parse as parse_version
 
-from pip.utils import display_path, rmtree
-from pip.vcs import vcs, VersionControl
+from pip9.utils import display_path, rmtree
+from pip9.vcs import vcs, VersionControl
 
 
 urlsplit = urllib_parse.urlsplit

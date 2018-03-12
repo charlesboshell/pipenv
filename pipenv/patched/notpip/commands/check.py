@@ -1,8 +1,8 @@
 import logging
 
-from pip.basecommand import Command
-from pip.operations.check import check_requirements
-from pip.utils import get_installed_distributions
+from pip9.basecommand import Command
+from pip9.operations.check import check_requirements
+from pip9.utils import get_installed_distributions
 
 
 logger = logging.getLogger(__name__)

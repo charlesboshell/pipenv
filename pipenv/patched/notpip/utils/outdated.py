@@ -6,14 +6,14 @@ import logging
 import os.path
 import sys
 
-from pip._vendor import lockfile
-from pip._vendor.packaging import version as packaging_version
+from pip9._vendor import lockfile
+from pip9._vendor.packaging import version as packaging_version
 
-from pip.compat import total_seconds, WINDOWS
-from pip.models import PyPI
-from pip.locations import USER_CACHE_DIR, running_under_virtualenv
-from pip.utils import ensure_dir, get_installed_version
-from pip.utils.filesystem import check_path_owner
+from pip9.compat import total_seconds, WINDOWS
+from pip9.models import PyPI
+from pip9.locations import USER_CACHE_DIR, running_under_virtualenv
+from pip9.utils import ensure_dir, get_installed_version
+from pip9.utils.filesystem import check_path_owner
 
 
 SELFCHECK_DATE_FMT = "%Y-%m-%dT%H:%M:%SZ"
@@ -93,7 +93,7 @@ def load_selfcheck_statefile():
 
 
 def pip_version_check(session):
-    """Check for an update for pip.
+    """Check for an update for pip9.
 
     Limit the frequency of checks to once per week. State is stored either in
     the active virtualenv or in the user's USER_CACHE_DIR keyed off the prefix
@@ -143,7 +143,7 @@ def pip_version_check(session):
         if (pip_version < remote_version and
                 pip_version.base_version != remote_version.base_version):
             # Advise "python -m pip" on Windows to avoid issues
-            # with overwriting pip.exe.
+            # with overwriting pip9.exe.
             if WINDOWS:
                 pip_cmd = "python -m pip"
             else:
