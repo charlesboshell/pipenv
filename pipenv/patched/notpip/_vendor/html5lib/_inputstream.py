@@ -1,12 +1,12 @@
 from __future__ import absolute_import, division, unicode_literals
 
-from pip._vendor.six import text_type, binary_type
-from pip._vendor.six.moves import http_client, urllib
+from pip9._vendor.six import text_type, binary_type
+from pip9._vendor.six.moves import http_client, urllib
 
 import codecs
 import re
 
-from pip._vendor import webencodings
+from pip9._vendor import webencodings
 
 from .constants import EOF, spaceCharacters, asciiLetters, asciiUppercase
 from .constants import ReparseException

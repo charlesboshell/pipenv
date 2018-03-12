@@ -1,10 +1,10 @@
 from __future__ import absolute_import
 
-import pip
-from pip.wheel import WheelCache
-from pip.req import InstallRequirement, RequirementSet, parse_requirements
-from pip.basecommand import Command
-from pip.exceptions import InstallationError
+import pip9
+from pip9.wheel import WheelCache
+from pip9.req import InstallRequirement, RequirementSet, parse_requirements
+from pip9.basecommand import Command
+from pip9.exceptions import InstallationError
 
 
 class UninstallCommand(Command):
@@ -44,7 +44,7 @@ class UninstallCommand(Command):
 
     def run(self, options, args):
         with self._build_session(options) as session:
-            format_control = pip.index.FormatControl(set(), set())
+            format_control = pip9.index.FormatControl(set(), set())
             wheel_cache = WheelCache(options.cache_dir, format_control)
             requirement_set = RequirementSet(
                 build_dir=None,

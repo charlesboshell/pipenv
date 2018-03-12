@@ -7,10 +7,10 @@ import os
 import shutil
 import sys
 
-from pip._vendor.six.moves.urllib import parse as urllib_parse
+from pip9._vendor.six.moves.urllib import parse as urllib_parse
 
-from pip.exceptions import BadCommand
-from pip.utils import (display_path, backup_dir, call_subprocess,
+from pip9.exceptions import BadCommand
+from pip9.utils import (display_path, backup_dir, call_subprocess,
                        rmtree, ask_path_exists)
 
 

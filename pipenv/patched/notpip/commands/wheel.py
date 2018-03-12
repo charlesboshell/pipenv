@@ -5,14 +5,14 @@ import logging
 import os
 import warnings
 
-from pip.basecommand import RequirementCommand
-from pip.exceptions import CommandError, PreviousBuildDirError
-from pip.req import RequirementSet
-from pip.utils import import_or_raise
-from pip.utils.build import BuildDirectory
-from pip.utils.deprecation import RemovedInPip10Warning
-from pip.wheel import WheelCache, WheelBuilder
-from pip import cmdoptions
+from pip9.basecommand import RequirementCommand
+from pip9.exceptions import CommandError, PreviousBuildDirError
+from pip9.req import RequirementSet
+from pip9.utils import import_or_raise
+from pip9.utils.build import BuildDirectory
+from pip9.utils.deprecation import RemovedInPip10Warning
+from pip9.wheel import WheelCache, WheelBuilder
+from pip9 import cmdoptions
 
 
 logger = logging.getLogger(__name__)

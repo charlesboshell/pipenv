@@ -8,15 +8,15 @@ try:
 except ImportError:
     from itertools import izip_longest as zip_longest
 
-from pip._vendor import six
+from pip9._vendor import six
 
-from pip.basecommand import Command
-from pip.exceptions import CommandError
-from pip.index import PackageFinder
-from pip.utils import (
+from pip9.basecommand import Command
+from pip9.exceptions import CommandError
+from pip9.index import PackageFinder
+from pip9.utils import (
     get_installed_distributions, dist_is_editable)
-from pip.utils.deprecation import RemovedInPip10Warning
-from pip.cmdoptions import make_option_group, index_group
+from pip9.utils.deprecation import RemovedInPip10Warning
+from pip9.cmdoptions import make_option_group, index_group
 
 logger = logging.getLogger(__name__)
 
@@ -138,7 +138,7 @@ class ListCommand(Command):
             warnings.warn(
                 "The default format will switch to columns in the future. "
                 "You can use --format=(legacy|columns) (or define a "
-                "format=(legacy|columns) in your pip.conf under the [list] "
+                "format=(legacy|columns) in your pip9.conf under the [list] "
                 "section) to disable this warning.",
                 RemovedInPip10Warning,
             )

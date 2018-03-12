@@ -8,17 +8,17 @@ import time
 import contextlib
 import logging
 
-from pip.compat import WINDOWS
-from pip.utils import format_size
-from pip.utils.logging import get_indentation
-from pip._vendor import six
-from pip._vendor.progress.bar import Bar, IncrementalBar
-from pip._vendor.progress.helpers import (WritelnMixin,
+from pip9.compat import WINDOWS
+from pip9.utils import format_size
+from pip9.utils.logging import get_indentation
+from pip9._vendor import six
+from pip9._vendor.progress.bar import Bar, IncrementalBar
+from pip9._vendor.progress.helpers import (WritelnMixin,
                                           HIDE_CURSOR, SHOW_CURSOR)
-from pip._vendor.progress.spinner import Spinner
+from pip9._vendor.progress.spinner import Spinner
 
 try:
-    from pip._vendor import colorama
+    from pip9._vendor import colorama
 # Lots of different errors can come from this, including SystemError and
 # ImportError.
 except Exception:

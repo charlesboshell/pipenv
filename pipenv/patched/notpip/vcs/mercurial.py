@@ -4,10 +4,10 @@ import logging
 import os
 import tempfile
 
-from pip.utils import display_path, rmtree
-from pip.vcs import vcs, VersionControl
-from pip.download import path_to_url
-from pip._vendor.six.moves import configparser
+from pip9.utils import display_path, rmtree
+from pip9.vcs import vcs, VersionControl
+from pip9.download import path_to_url
+from pip9._vendor.six.moves import configparser
 
 
 logger = logging.getLogger(__name__)

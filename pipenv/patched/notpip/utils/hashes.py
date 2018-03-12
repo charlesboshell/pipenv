@@ -2,9 +2,9 @@ from __future__ import absolute_import
 
 import hashlib
 
-from pip.exceptions import HashMismatch, HashMissing, InstallationError
-from pip.utils import read_chunks
-from pip._vendor.six import iteritems, iterkeys, itervalues
+from pip9.exceptions import HashMismatch, HashMissing, InstallationError
+from pip9.utils import read_chunks
+from pip9._vendor.six import iteritems, iterkeys, itervalues
 
 
 # The recommended hash algo of the moment. Change this whenever the state of

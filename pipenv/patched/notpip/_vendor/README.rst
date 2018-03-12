@@ -30,13 +30,13 @@ higher quality and more battle tested code, centralization of bug fixes
 (particularly security sensitive ones), and better/more features for less work.
 
 However, there is several issues with having dependencies in the traditional
-way (via ``install_requires``) for pip. These issues are:
+way (via ``install_requires``) for pip9. These issues are:
 
 * Fragility. When pip depends on another library to function then if for
   whatever reason that library either isn't installed or an incompatible
   version is installed then pip ceases to function. This is of course true for
   all Python applications, however for every application *except* for pip the
-  way you fix it is by re-running pip. Obviously when pip can't run you can't
+  way you fix it is by re-running pip9. Obviously when pip can't run you can't
   use pip to fix pip so you're left having to manually resolve dependencies and
   installing them by hand.
 
@@ -53,7 +53,7 @@ way (via ``install_requires``) for pip. These issues are:
 
 * Security. On the surface this is oxymoronic since traditionally vendoring
   tends to make it harder to update a dependent library for security updates
-  and that holds true for pip. However given the *other* reasons that exist for
+  and that holds true for pip9. However given the *other* reasons that exist for
   pip to avoid dependencies the alternative (and what was done historically) is
   for pip to reinvent the wheel itself. This led to pip having implemented
   its own HTTPS verification routines to work around the lack of ssl
@@ -67,7 +67,7 @@ way (via ``install_requires``) for pip. These issues are:
 * Bootstrapping. Currently most of the popular methods of installing pip rely
   on the fact that pip is self contained to install pip itself. These tools
   work by bundling a copy of pip, adding it to the sys.path and then executing
-  that copy of pip. This is done instead of implementing a "mini" installer to
+  that copy of pip9. This is done instead of implementing a "mini" installer to
   again reduce duplication, pip already knows how to install a Python package
   and is going to be vastly more battle tested than any sort of mini installer
   could ever possibly be.
@@ -82,7 +82,7 @@ exception to this, is it is acceptable to remove the
 ``pip/_vendor/requests/cacert.pem`` file provided you ensure that the
 ``ssl.get_default_verify_paths().cafile`` API returns the correct CA bundle for
 your system. This will ensure that pip will use your system provided CA bundle
-instead of the copy bundled with pip.
+instead of the copy bundled with pip9.
 
 In the longer term, if someone has a *portable* solution to the above problems,
 other than the bundling method we currently use, that doesn't add additional
@@ -101,10 +101,10 @@ pkg_resources has been pulled in from setuptools 28.8.0
 Modifications
 -------------
 
-* html5lib has been modified to import six from pip._vendor
-* pkg_resources has been modified to import its externs from pip._vendor
-* CacheControl has been modified to import its dependencies from pip._vendor
-* packaging has been modified to import its dependencies from pip._vendor
+* html5lib has been modified to import six from pip9._vendor
+* pkg_resources has been modified to import its externs from pip9._vendor
+* CacheControl has been modified to import its dependencies from pip9._vendor
+* packaging has been modified to import its dependencies from pip9._vendor
 * requests has been modified *not* to optionally load any C dependencies.
 * Modified distro to delay importing argparse to avoid errors on 2.6
 

@@ -10,11 +10,11 @@ try:
 except ImportError:
     import dummy_threading as threading
 
-from pip.compat import WINDOWS
-from pip.utils import ensure_dir
+from pip9.compat import WINDOWS
+from pip9.utils import ensure_dir
 
 try:
-    from pip._vendor import colorama
+    from pip9._vendor import colorama
 # Lots of different errors can come from this, including SystemError and
 # ImportError.
 except Exception:

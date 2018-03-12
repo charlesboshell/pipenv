@@ -1,12 +1,12 @@
 from __future__ import absolute_import, division, unicode_literals
-from pip._vendor.six import with_metaclass, viewkeys, PY3
+from pip9._vendor.six import with_metaclass, viewkeys, PY3
 
 import types
 
 try:
     from collections import OrderedDict
 except ImportError:
-    from pip._vendor.ordereddict import OrderedDict
+    from pip9._vendor.ordereddict import OrderedDict
 
 from . import _inputstream
 from . import _tokenizer
