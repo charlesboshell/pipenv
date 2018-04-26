@@ -4,10 +4,10 @@ import logging
 import os
 import tempfile
 
-from pip.compat import uses_pycache, WINDOWS, cache_from_source
-from pip.exceptions import UninstallationError
-from pip.utils import rmtree, ask, is_local, renames, normalize_path
-from pip.utils.logging import indent_log
+from pip9.compat import uses_pycache, WINDOWS, cache_from_source
+from pip9.exceptions import UninstallationError
+from pip9.utils import rmtree, ask, is_local, renames, normalize_path
+from pip9.utils.logging import indent_log
 
 
 logger = logging.getLogger(__name__)

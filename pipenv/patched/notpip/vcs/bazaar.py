@@ -10,9 +10,9 @@ try:
 except ImportError:
     import urlparse as urllib_parse
 
-from pip.utils import rmtree, display_path
-from pip.vcs import vcs, VersionControl
-from pip.download import path_to_url
+from pip9.utils import rmtree, display_path
+from pip9.vcs import vcs, VersionControl
+from pip9.download import path_to_url
 
 
 logger = logging.getLogger(__name__)

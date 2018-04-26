@@ -7,8 +7,8 @@ from __future__ import absolute_import
 import os
 import sys
 
-from pip.compat import WINDOWS, expanduser
-from pip._vendor.six import PY2, text_type
+from pip9.compat import WINDOWS, expanduser
+from pip9._vendor.six import PY2, text_type
 
 
 def user_cache_dir(appname):

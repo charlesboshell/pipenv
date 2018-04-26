@@ -3,7 +3,7 @@ from __future__ import absolute_import
 
 from itertools import chain, groupby, repeat
 
-from pip._vendor.six import iteritems
+from pip9._vendor.six import iteritems
 
 
 class PipError(Exception):
@@ -158,7 +158,7 @@ class HashMissing(HashError):
         self.gotten_hash = gotten_hash
 
     def body(self):
-        from pip.utils.hashes import FAVORITE_HASH  # Dodge circular import.
+        from pip9.utils.hashes import FAVORITE_HASH  # Dodge circular import.
 
         package = None
         if self.req:

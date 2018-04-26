@@ -3,13 +3,13 @@ from __future__ import absolute_import
 import logging
 import re
 
-import pip
-from pip.req import InstallRequirement
-from pip.req.req_file import COMMENT_RE
-from pip.utils import get_installed_distributions
-from pip._vendor import pkg_resources
-from pip._vendor.packaging.utils import canonicalize_name
-from pip._vendor.pkg_resources import RequirementParseError
+import pip9
+from pip9.req import InstallRequirement
+from pip9.req.req_file import COMMENT_RE
+from pip9.utils import get_installed_distributions
+from pip9._vendor import pkg_resources
+from pip9._vendor.packaging.utils import canonicalize_name
+from pip9._vendor.pkg_resources import RequirementParseError
 
 
 logger = logging.getLogger(__name__)
@@ -45,7 +45,7 @@ def freeze(
                                             skip=(),
                                             user_only=user_only):
         try:
-            req = pip.FrozenRequirement.from_dist(
+            req = pip9.FrozenRequirement.from_dist(
                 dist,
                 dependency_links
             )
